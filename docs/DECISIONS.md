@@ -10,7 +10,7 @@
 | A/B boot slots with attempt counting | A bad update is rolled back by the loader without a person | Disk space for two slots |
 | TLS, DNS and TCP/IP in a user-space domain with no device capability | A bug in the stack cannot touch hardware | One IPC hop between driver and stack, one memory copy per packet |
 | Per-sector AES-GCM sealing in the storage domain | Data at rest encrypted by design | Cost per sector |
-| Own bootloader for Apple silicon, no m1n1 or Asahi code | The OS owns its whole boot path; public docs used for hardware facts only | Large amount of driver work done against models before any real machine |
+| Own bootloader for Apple silicon, no m1n1 or Asahi code | The OS owns its whole boot path; No m1n1 or Asahi code copied; hardware facts were read from Linux, m1n1 and Asahi sources | Large amount of driver work done against models before any real machine |
 | Test hardware drivers against register models on the host | Drivers can be developed and regression-tested with no Mac | A model can be wrong; real hardware remains the judge |
 | Licences limited to permissive ones | The OS can ship as a proprietary product | Some well-known crates are excluded or rewritten |
 | Record what each check costs and run the cheapest one | A clean image build is 50 to 95 minutes | Discipline: do not rebuild the image to check a one-line fix |
